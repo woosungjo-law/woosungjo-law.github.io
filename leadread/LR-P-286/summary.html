@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>요건표를 지우면 그 자리에 무엇이 들어오는가</title>
+<meta name="description" content="콜린스는 학위를 배제의 도구로, 골딘과 캐츠는 축적된 능력의 기록으로 읽는다. 요건을 지운 자리에 무엇을 넣었는지가 두 진단을 가른다.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="article">
+<meta property="og:title" content="요건표를 지우면 그 자리에 무엇이 들어오는가">
+<meta property="og:description" content="콜린스는 학위를 배제의 도구로, 골딘과 캐츠는 축적된 능력의 기록으로 읽는다. 요건을 지운 자리에 무엇을 넣었는지가 두 진단을 가른다.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="연구 노트">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" crossorigin href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700;800;900&display=swap">
+<link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.85;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,p,ol,ul,blockquote{margin:0;padding:0}
+ol,ul{list-style:none}
+.page{display:flex;flex-direction:column;margin:0 auto;width:100%}
+.hd{order:1}.pq{order:2}.secs{order:3}.kp{order:4}.ft{order:5}
+.kicker{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.12em;color:var(--acc)}
+.headline{font-family:var(--head);word-break:keep-all;text-wrap:balance}
+.meta{font-family:var(--sans);font-size:13px;color:var(--mute);letter-spacing:.02em}
+.meta .dot{margin:0 .55em;opacity:.6}
+.sec-body p+p{margin-top:.9em}
+.ft{font-family:var(--sans);font-size:13px;line-height:1.7;color:var(--mute)}
+.ft h3{font-size:12px;letter-spacing:.14em;font-weight:600;margin-bottom:6px;color:var(--ink)}
+.ft .src li{padding-left:1em;text-indent:-1em}
+.ft .src li::before{content:"· "}
+.ft .disc{margin-top:18px}
+.ft .by{margin-top:4px;color:var(--ink);font-weight:600}
+a{color:inherit}
+@media (prefers-reduced-motion:no-preference){.page>*{animation:rise .5s ease both}.page>*:nth-child(2){animation-delay:.05s}.page>*:nth-child(3){animation-delay:.1s}@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
+
+/* S1 대립형 — 잉크 & 크림 / 주홍 포인트 / 좌우 대칭 */
+:root{--bg:#f6f1e7;--ink:#1b1a17;--mute:#6b655a;--acc:#b23a26;--line:#1b1a17;--soft:#ece4d3;--head:"Noto Serif KR","Nanum Myeongjo",serif;--body:"Noto Serif KR","Nanum Myeongjo",serif;--sans:"Pretendard Variable",Pretendard,-apple-system,"Noto Sans KR",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#151412;--ink:#eee7d7;--mute:#a59d8c;--acc:#e0664f;--line:#eee7d7;--soft:#211f1b}}
+body{font-size:16.5px}
+.page{max-width:1040px;padding:28px 20px 72px}
+.hd{border-top:4px solid var(--line);padding-top:6px;position:relative;text-align:center;margin-bottom:36px}
+.hd::before{content:"";display:block;border-top:1px solid var(--line);margin-bottom:26px}
+.kicker{display:inline-block;margin-bottom:14px}
+.headline{font-weight:900;font-size:clamp(27px,6.2vw,52px);line-height:1.3;letter-spacing:-.02em}
+.lede{max-width:680px;margin:22px auto 0;font-size:clamp(16px,2.3vw,19px);line-height:1.85;color:var(--ink);opacity:.88;text-align:left}
+.meta{margin-top:20px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.pq{margin:6px auto 44px;max-width:760px;text-align:center;padding:30px 4px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);position:relative}
+.pq p{font-weight:700;font-size:clamp(20px,3.6vw,30px);line-height:1.55;letter-spacing:-.01em;color:var(--acc)}
+.pq::before{content:"\201C";position:absolute;left:50%;top:-20px;transform:translateX(-50%);background:var(--bg);padding:0 12px;font-size:44px;line-height:1;color:var(--acc);font-family:var(--head)}
+.secs{display:grid;grid-template-columns:1fr;gap:0}
+.sec{padding:0;position:relative}
+.sec .num{display:block;font-family:var(--sans);font-weight:800;font-size:12px;letter-spacing:.14em;color:var(--acc);margin-bottom:8px}
+.sec h2{font-size:clamp(20px,3.4vw,25px);font-weight:800;line-height:1.4;margin-bottom:12px;letter-spacing:-.01em}
+.sec-body{font-size:16.5px;line-height:1.9}
+.sec:nth-child(1),.sec:nth-child(2){padding-bottom:8px}
+.sec:nth-child(2){margin-top:44px;padding-top:34px;border-top:1px solid var(--line)}
+.sec:nth-child(2)::before{content:"VS";position:absolute;left:50%;top:-17px;transform:translateX(-50%);width:34px;height:34px;line-height:34px;border-radius:50%;background:var(--acc);color:#fff;font:800 11px/34px var(--sans);text-align:center;letter-spacing:.04em}
+.sec:nth-child(n+3){margin-top:36px;padding-top:28px;border-top:3px double var(--line)}
+.kp{margin:44px 0 0;padding:26px 22px;background:var(--soft);border-top:3px solid var(--acc)}
+.kp-t{font-family:var(--sans);font-size:13px;letter-spacing:.14em;font-weight:700;color:var(--acc);margin-bottom:14px}
+.kp li{display:flex;gap:14px;padding:11px 0;border-top:1px solid color-mix(in srgb,var(--ink) 18%,transparent)}
+.kp li:first-child{border-top:0}
+.kp-n{flex:none;font-family:var(--sans);font-weight:800;font-size:13px;color:var(--acc);padding-top:.35em}
+.kp-x{font-weight:600;line-height:1.7}
+.ft{margin-top:44px;padding-top:20px;border-top:4px solid var(--line)}
+@media (min-width:820px){
+  .page{padding:48px 40px 96px}
+  .secs{grid-template-columns:1fr 1fr;column-gap:0}
+  .sec:nth-child(1){padding-right:40px}
+  .sec:nth-child(2){margin-top:0;padding-top:0;border-top:0;padding-left:40px;border-left:1px solid var(--line)}
+  .sec:nth-child(2)::before{left:-17px;top:0;transform:none}
+  .sec:nth-child(n+3){grid-column:1/-1}
+  .sec:nth-child(n+3) .sec-body{max-width:820px}
+  .kp li{padding:13px 0}
+}
+</style>
+</head>
+<body data-tpl="S1">
+<main id="root" class="page"></main>
+<noscript><p style="padding:24px">이 페이지는 JavaScript가 필요합니다.</p></noscript>
+<script id="col-data" type="application/json">{"col_id": "LR-P-286", "title": "요건표를 지우면 그 자리에 무엇이 들어오는가", "col_type": "대립형", "kicker": "리더십과권력 · 자격", "byline": "조우성", "date": "2026-12-06", "summary": {"headline": "문을 넓히는 일과 무엇을 잴지 정하는 일은 다르다", "lede": "콜린스는 학위를 배제의 도구로, 골딘과 캐츠는 축적된 능력의 기록으로 읽는다. 요건을 지운 자리에 무엇을 넣었는지가 두 진단을 가른다.", "sections": [{"h": "판단을 대신하는 한 줄", "body": "학력 요건은 심사 기준을 단순하게 만든다. 다만 그 한 줄이 능력의 증거인지 문을 좁히는 장치인지 구분되지 않는다. 요건이 오르면 교육이 길어지고, 길어진 교육이 다시 요건의 근거가 된다."}, {"h": "반대의 역사", "body": "교육 공급이 기술 수요를 앞질렀던 시기에 생산성이 올랐고 임금 격차는 줄었다. 이 관점에서 학위는 배제의 도구가 아니라 축적된 능력의 기록이다. 같은 제도가 다르게 읽힌다."}, {"h": "요건을 지운 회사", "body": "2015년 언스트앤영은 학위 등급과 고교 성적 요건을 없애고 수리 테스트와 강점 평가로 바꿨다. 지원자는 75퍼센트 늘었고, 새로 뽑힌 이들의 18퍼센트는 옛 기준으로는 지원할 수 없던 사람들이었다."}, {"h": "표지는 이동한다", "body": "학위를 걷어낸 자리에 인턴 경력이나 특정 자격증이 들어오면 배제는 사라지지 않고 옮겨 간다. 물어야 할 것은 학위가 필요한지가 아니라 그 자리에 무엇을 넣었고 그것이 능력을 재는지다."}], "keypoints": ["요건이 무엇을 대신하는지 본다", "문을 넓힌 뒤의 측정을 정한다", "표지가 이동하는 자리를 확인한다", "검증 비용을 함께 계산한다"], "pull_quote": "요건을 없애는 일은 선악이 아니라 무엇을 잴 것인가의 선택이다.", "sources": ["Collins (1979) — 자격이 닫는 문", "Goldin·Katz (2008) — 교육이 만든 능력"]}, "cards": {"cards": [{"kind": "cover", "title": "한 줄의 힘", "body": "채용 공고의 학력 요건 한 줄은 판단을 대신해 줍니다. 지원자 풀이 좁아지고 심사는 단순해집니다. 문제는 그 한 줄이 능력의 증거인지 문을 좁히는 장치인지 구분되지 않는다는 점입니다.", "small": "출발점"}, {"kind": "point", "title": "자격 인플레이션", "body": "직업 집단이 요건을 올리면 그 요건을 갖춘 사람의 공급이 줄고 기존 구성원의 지위가 지켜집니다. 요건이 오르면 교육이 길어지고, 길어진 교육이 다시 다음 요건의 근거가 됩니다.", "small": "Collins (1979)"}, {"kind": "compare", "title": "닫는 문과 쌓인 능력", "body": "학위는 집단의 문을 닫는 장치다||교육 공급이 수요를 앞질렀던 시기 학위는 축적된 능력의 기록이었다. 같은 제도가 어느 쪽으로 읽히는지는 그 자리에 무엇을 넣는지가 가른다.", "small": "Goldin·Katz (2008)"}, {"kind": "quote", "title": "요건을 지운 실험", "body": "2015년 언스트앤영은 학위와 고교 성적 요건을 없앴습니다. 지원자는 75퍼센트 늘고, 새로 뽑힌 이들의 18퍼센트는 옛 기준으로는 지원조차 할 수 없던 사람들이었습니다.", "small": "2015"}, {"kind": "close", "title": "그 자리에 무엇을", "body": "우리 조직의 요건표에서 학위를 지우면 그 자리에 무엇을 넣을지 답할 수 있습니까. 답이 \"잘 모르겠다\"라면 그 요건은 아직 측정이 아니라 관행입니다.", "small": "점검"}], "source_line": "Collins (1979) · Goldin·Katz (2008) · Veblen (1899) 토픽 재구성"}}</script>
+<script>
+window.TPL={"kpTitle": "두 관점, 한눈에", "srcTitle": "출처"};
+(function () {
+  var CFG = window.TPL || {};
+  var root = document.getElementById('root');
+  var D;
+  try {
+    D = JSON.parse(document.getElementById('col-data').textContent);
+  } catch (e) {
+    root.textContent = '데이터를 불러오지 못했습니다. (템플릿 단독 열람 시 정상)';
+    return;
+  }
+  var S = D.summary || {};
+  function el(t, c, x) {
+    var e = document.createElement(t);
+    if (c) e.className = c;
+    if (x != null && x !== '') e.textContent = x;
+    return e;
+  }
+  function ok(v) { return typeof v === 'string' && v.trim().length > 0; }
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  function paras(parent, text) {
+    String(text || '').split(/\n+/).forEach(function (p) {
+      if (p.trim()) parent.appendChild(el('p', null, p.trim()));
+    });
+  }
+  var secs = Array.isArray(S.sections) ? S.sections.filter(function (s) { return s && (ok(s.h) || ok(s.body)); }) : [];
+  var kps = Array.isArray(S.keypoints) ? S.keypoints.filter(ok) : [];
+  var srcs = Array.isArray(S.sources) ? S.sources.filter(ok) : [];
+  var headline = ok(S.headline) ? S.headline : (D.title || '');
+  var by = ok(D.byline) ? D.byline : '조우성';
+  var date = ok(D.date) ? D.date.replace(/-/g, '.') : '';
+
+  var chars = (S.lede || '').length;
+  secs.forEach(function (s) { chars += (s.h || '').length + (s.body || '').length; });
+  kps.forEach(function (k) { chars += k.length; });
+  var mins = Math.max(1, Math.round(chars / 550));
+
+  /* header */
+  var hd = el('header', 'hd');
+  if (ok(D.kicker)) hd.appendChild(el('p', 'kicker', D.kicker));
+  hd.appendChild(el('h1', 'headline', headline));
+  if (ok(S.lede)) {
+    var lede = el('div', 'lede');
+    if (CFG.ledeLabel) lede.appendChild(el('span', 'lede-label', CFG.ledeLabel));
+    lede.appendChild(el('p', null, S.lede.trim()));
+    if (CFG.splitLede) { lede.classList.add('lede-x'); root.appendChild(lede); } else { hd.appendChild(lede); }
+  }
+  var meta = el('p', 'meta');
+  var parts = [by];
+  if (date) parts.push(date);
+  parts.push('읽는 시간 약 ' + mins + '분');
+  parts.forEach(function (t, i) {
+    if (i) meta.appendChild(el('span', 'dot', '·'));
+    meta.appendChild(el('span', null, t));
+  });
+  hd.appendChild(meta);
+  root.appendChild(hd);
+
+  /* pull quote */
+  if (ok(S.pull_quote)) {
+    var pq = el('blockquote', 'pq');
+    pq.appendChild(el('p', null, S.pull_quote.trim()));
+    root.appendChild(pq);
+  }
+
+  /* sections */
+  if (secs.length) {
+    var wrap = el('section', 'secs');
+    secs.forEach(function (s, i) {
+      var sec = el('article', 'sec');
+      sec.appendChild(el('span', 'num', pad2(i + 1)));
+      var box = el('div', 'sec-in');
+      if (ok(s.h)) box.appendChild(el('h2', null, s.h.trim()));
+      var b = el('div', 'sec-body');
+      paras(b, s.body);
+      box.appendChild(b);
+      sec.appendChild(box);
+      wrap.appendChild(sec);
+    });
+    root.appendChild(wrap);
+  }
+
+  /* keypoints */
+  if (kps.length) {
+    var kp = el('aside', 'kp');
+    kp.appendChild(el('h2', 'kp-t', CFG.kpTitle || '핵심 정리'));
+    var ol = el('ol');
+    kps.forEach(function (k, i) {
+      var li = el('li');
+      li.appendChild(el('span', 'kp-n', pad2(i + 1)));
+      li.appendChild(el('span', 'kp-x', k.trim()));
+      if (CFG.checkable) {
+        li.tabIndex = 0;
+        li.setAttribute('role', 'checkbox');
+        li.setAttribute('aria-checked', 'false');
+        var tg = function () {
+          var on = li.getAttribute('aria-checked') !== 'true';
+          li.setAttribute('aria-checked', on ? 'true' : 'false');
+        };
+        li.addEventListener('click', tg);
+        li.addEventListener('keydown', function (e) {
+          if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); tg(); }
+        });
+      }
+      ol.appendChild(li);
+    });
+    kp.appendChild(ol);
+    root.appendChild(kp);
+  }
+
+  /* footer */
+  var ft = el('footer', 'ft');
+  if (srcs.length) {
+    var sd = el('div', 'src');
+    sd.appendChild(el('h3', null, CFG.srcTitle || '출처'));
+    var ul = el('ul');
+    srcs.forEach(function (s) { ul.appendChild(el('li', null, s.trim())); });
+    sd.appendChild(ul);
+    ft.appendChild(sd);
+  }
+  ft.appendChild(el('p', 'disc', '독서·연구 노트이며 법률·투자 자문이 아닙니다.'));
+  ft.appendChild(el('p', 'by', by + (date ? ' · ' + date : '')));
+  root.appendChild(ft);
+  document.body.setAttribute('data-ready', '1');
+})();
+</script>
+</body>
+</html>
