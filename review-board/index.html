@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="description" content="조선혜 사건의 2026년 12월 29일 회의 내용을 바탕으로 한 내부 자료확보·확인 보드">
+  <meta name="description" content="조선혜 사건의 2026년 12월 29일 회의 내용을 바탕으로 한 자료확보·확인 보드">
   <title>조선혜 사건 자료확보 보드</title>
   <style>
     :root {
@@ -129,7 +129,7 @@
     .signal-label { display: block; margin-bottom: 10px; color: var(--quiet); font-size: 10px; font-weight: 760; letter-spacing: .13em; text-transform: uppercase; }
     .signal-value { display: block; font: 500 24px/1.2 var(--display); letter-spacing: -.02em; }
     .signal-detail { display: block; margin-top: 5px; color: var(--muted); font-size: 11px; }
-    .section { border: 1px solid var(--line); background: var(--surface); }
+    .section { min-width: 0; border: 1px solid var(--line); background: var(--surface); }
     .section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 14px; padding: 19px 20px 15px; border-bottom: 1px solid var(--line); }
     .section-head h2 { margin: 0; font: 500 23px/1.2 var(--display); letter-spacing: -.015em; }
     .section-head p { margin: 5px 0 0; color: var(--muted); font-size: 12px; }
@@ -168,7 +168,7 @@
     .ledger td:first-child { min-width: 142px; font-weight: 680; }
     .ledger .amount { white-space: nowrap; font-weight: 700; }
     .ledger .note-cell { color: var(--muted); }
-    .table-wrap { overflow-x: auto; }
+    .table-wrap { width: 100%; min-width: 0; max-width: 100%; overflow-x: auto; }
     .boundary-list { display: grid; gap: 0; padding: 0 20px; }
     .boundary { display: grid; grid-template-columns: 10px minmax(0, 1fr); gap: 10px; padding: 13px 0; border-bottom: 1px solid var(--line); }
     .boundary:last-child { border-bottom: 0; }
@@ -217,7 +217,7 @@
       .task-toolbar { padding: 10px 14px; }
       .task { grid-template-columns: 24px minmax(0, 1fr); gap: 9px; padding: 13px 14px; }
       .task .priority { grid-column: 2; justify-self: start; margin-top: -2px; }
-      .two-col { grid-template-columns: 1fr; }
+      .two-col { grid-template-columns: minmax(0, 1fr); }
       .table-wrap { margin: 0; }
       .ledger { min-width: 640px; }
       .schedule { grid-template-columns: 1fr; }
@@ -441,7 +441,7 @@
         <footer class="source-footer">
           <p>기준 자료 · 회의록 전사본과 압류상황 화면 캡처 · 원본 음성 및 기관 원자료 대조 전</p>
           <div class="source-links">
-            <a href="../M-20261229_조선혜_3자회의_신용채무리스크_정리.md">정리 메모 열기</a>
+            <a href="#evidence">출처별 기록 보기</a>
             <a href="#pageTitle">맨 위로</a>
           </div>
         </footer>
