@@ -187,7 +187,7 @@
     .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
     @media (max-width: 980px) {
       .shell { padding: 22px 20px 34px; }
-      .layout { grid-template-columns: 1fr; gap: 14px; }
+      .layout { grid-template-columns: minmax(0, 1fr); gap: 14px; }
       .rail { position: static; grid-template-columns: minmax(0, 1.4fr) minmax(180px, .6fr); }
       .rail-nav { display: flex; align-items: center; gap: 2px; overflow-x: auto; }
       .rail-label { display: none; }
@@ -201,7 +201,7 @@
       .date-badge { display: none; }
       .masthead { grid-template-columns: 1fr; gap: 18px; padding: 28px 0 20px; }
       .case-stamp { min-width: 0; }
-      .rail { grid-template-columns: 1fr; }
+      .rail { grid-template-columns: minmax(0, 1fr); }
       .rail-note { display: none; }
       .signals { grid-template-columns: 1fr; }
       .signal { min-height: 0; padding: 13px 15px; }
